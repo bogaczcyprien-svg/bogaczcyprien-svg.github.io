@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Alto, l'appli des alternants : aide, confidentialité et mentions légales.">
+<title>Alto · Aide et confidentialité</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+/* Une colonne de lecture, sections en blocs de verre discrets, comme dans l'appli */
+:root {
+  --bg: #f3f5f8; --surface: #ffffff; --fg: #121826; --fg2: #4a5468; --line: #dfe4ec; --accent: #0f9f7c;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0b1020; --surface: #141b2e; --fg: #eef2fa; --fg2: #a3adc2; --line: #232c44; --accent: #5ee6c0; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #0b1020; --surface: #141b2e; --fg: #eef2fa; --fg2: #a3adc2; --line: #232c44; --accent: #5ee6c0; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.6 var(--body); }
+main { max-width: 680px; margin: 0 auto; padding-block: 48px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 14px; }
+.sur { font: 600 12px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+h1 { font: 700 clamp(30px, 6vw, 40px)/1.1 var(--display); margin: 6px 0 4px; text-wrap: balance; }
+.maj { color: var(--fg2); font-size: 14px; margin: 0 0 18px; }
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+section.bref { border-color: var(--accent); }
+h2 { font: 600 18px/1.3 var(--display); margin: 0 0 6px; }
+h1.partie { font-size: clamp(24px, 5vw, 30px); margin: 30px 0 4px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+nav a { color: var(--accent); font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid var(--line); border-radius: 99px; padding: 6px 12px; }
+a { color: var(--accent); }
+p { margin: 0; color: var(--fg2); }
+footer { color: var(--fg2); font-size: 13px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <div class="sur">Alto · l'appli des alternants</div>
+    <h1>Politique de confidentialité</h1>
+    <p class="maj">Mise à jour le 9 décembre 2026</p>
+    <nav><a href="#confidentialite">Confidentialité</a><a href="#aide">Aide et contact</a><a href="#mentions">Mentions légales</a></nav>
+  </div>
+  <section class="bref" id="confidentialite"><h2>En bref</h2><p>Alto ne collecte aucune donnée personnelle. Il n'y a pas de compte, pas de publicité, pas de traceur et rien n'est envoyé à Alto. Tout ce que tu saisis reste sur ton téléphone.</p></section>
+  <section><h2>Ce que tu saisis</h2><p>Prénom, âge (ou date de naissance si tu choisis de la donner), dates et type de contrat, salaire, rythme d'alternance, notes, budget, journal, échéances et congés. Ces informations servent uniquement aux calculs affichés dans l'appli et sont stockées localement sur ton appareil.</p></section>
+  <section><h2>Partage</h2><p>Alto ne transmet tes données à personne. Elles quittent ton téléphone seulement si tu le décides : export du planning vers ton agenda, export du journal ou fichier de sauvegarde, que tu envoies où tu veux.</p></section>
+  <section><h2>Planning du CFA</h2><p>Si tu relies le planning de ton CFA (lien iCalendar de Net-YParéo ou d'un autre logiciel), ton téléphone le télécharge directement sur le site de ton CFA, sans passer par Alto. Le lien reste sur ton téléphone (il n'est pas dans les sauvegardes). Mon CFA → Déconnecter efface le lien et les cours importés.</p></section>
+  <section><h2>Notifications et widget</h2><p>Les rappels sont programmés sur ton téléphone, sans serveur. Le widget d'écran d'accueil lit les données stockées localement.</p></section>
+  <section><h2>Abonnement Premium</h2><p>Le paiement passe entièrement par Google Play ou l'App Store. Alto ne voit ni ta carte, ni ton nom, ni ton adresse e-mail : l'appli reçoit seulement de la boutique la confirmation que ton abonnement est actif.</p></section>
+  <section><h2>Liens externes</h2><p>Certains boutons ouvrent des sites officiels (service-public.fr, CAF…) ou Instagram. Ces sites ont leur propre politique de confidentialité.</p></section>
+  <section><h2>Sauvegarde du téléphone</h2><p>Si la sauvegarde automatique de ton téléphone est activée (Google ou iCloud), elle peut inclure les données d'Alto, dans ton propre compte. Alto n'y a pas accès : ça sert seulement à tout retrouver sur un nouveau téléphone.</p></section>
+  <section><h2>Suppression</h2><p>Profil → Effacer mes données supprime tout immédiatement. Désinstaller l'appli supprime aussi toutes les données.</p></section>
+  <section><h2>Enfants</h2><p>Alto s'adresse aux alternants, à partir de 15 ans, et ne collecte aucune donnée, y compris pour les mineurs.</p></section>
+  <section><h2>Contact</h2><p>Une question ? Écris-nous à <a href="mailto:bogaczcyprien@gmail.com">bogaczcyprien@gmail.com</a> ou sur Instagram : <a href="https://instagram.com/alto.alternance">@alto.alternance</a>.</p></section>
+  <h1 class="partie" id="aide">Aide et contact</h1>
+  <section><h2>Nous écrire</h2><p>Un bug, une question, une idée ? Écris-nous à <a href="mailto:bogaczcyprien@gmail.com">bogaczcyprien@gmail.com</a> ou sur Instagram : <a href="https://instagram.com/alto.alternance">@alto.alternance</a>. On répond en général sous 48 h.</p></section>
+  <section><h2>Récupérer Premium sur un nouveau téléphone</h2><p>Connecte-toi avec le même compte Google ou Apple, puis Profil → Alto Premium → Restaurer mes achats.</p></section>
+  <section><h2>Résilier mon abonnement</h2><p>Sur Android : Google Play → ton profil → Paiements et abonnements → Abonnements → Alto. Sur iPhone : Réglages → ton nom → Abonnements → Alto. La résiliation prend effet à la fin de la période en cours.</p></section>
+  <section><h2>Changer de téléphone sans perdre mes données</h2><p>Profil → Sauvegarder mes données, garde le fichier (Drive, iCloud, mail), puis Profil → Restaurer une sauvegarde sur le nouveau téléphone.</p></section>
+  <h1 class="partie" id="mentions">Mentions légales</h1>
+  <section><h2>Éditeur</h2><p>Cyprien Bogacz EI, entrepreneur individuel<br>SIRET 133 529 677 00014 · TVA non applicable, art. 293 B du CGI<br>30 rue de la Touche, 37210 Vernou-sur-Brenne<br>E-mail : <a href="mailto:bogaczcyprien@gmail.com">bogaczcyprien@gmail.com</a> · Instagram : <a href="https://instagram.com/alto.alternance">@alto.alternance</a></p></section>
+  <section><h2>Hébergement</h2><p>Alto fonctionne sans serveur : aucune donnée n'est hébergée. Ce site est hébergé par GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p></section>
+  <section><h2>Abonnement</h2><p>Premium est vendu et facturé par Google Play ou l'App Store, qui gèrent le paiement, le renouvellement et les remboursements.</p></section>
+  <section><h2>Informations</h2><p>Les montants et règles affichés (salaire, aides, congés) sont des estimations basées sur les textes officiels en vigueur. Ils ne remplacent pas ta fiche de paie, ton contrat ou l'avis d'un organisme officiel.</p></section>
+  <footer>Alto · application Android et iOS</footer>
+</main>
+</body></html>
